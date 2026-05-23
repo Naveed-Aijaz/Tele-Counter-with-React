@@ -1,0 +1,132 @@
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #111827;
+  padding: 15px;
+  font-family: "Poppins", sans-serif;
+}
+
+.tele-counter {
+  width: 340px;
+  max-width: 100%;
+  margin: auto;
+
+  padding: 30px 25px;
+  border-radius: 22px;
+
+  background: linear-gradient(145deg, #1e1e2f, #2b2b45);
+
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.35),
+    inset 0 1px 1px rgba(255, 255, 255, 0.05);
+
+  text-align: center;
+  color: white;
+
+  h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+  }
+
+  h2 {
+    font-size: 4rem;
+    margin: 20px 0 30px;
+    font-weight: 800;
+    color: #00d4ff;
+    text-shadow: 0 0 15px rgba(0, 212, 255, 0.5);
+  }
+
+  .btn-group {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 30px;
+
+    button {
+      border: none;
+      outline: none;
+      padding: 12px 18px;
+      border-radius: 14px;
+
+      font-size: 1rem;
+      font-weight: 600;
+      color: white;
+
+      cursor: pointer;
+      transition: 0.3s ease;
+
+      &:hover {
+        transform: translateY(-3px);
+      }
+
+      &:active {
+        transform: scale(0.96);
+      }
+    }
+
+    .increment {
+      background: #00c853;
+
+      &:hover {
+        background: #00e676;
+      }
+    }
+
+    .decrement {
+      background: #ff1744;
+
+      &:hover {
+        background: #ff4569;
+      }
+    }
+
+    .reset {
+      background: #ff9100;
+
+      &:hover {
+        background: #ffab40;
+      }
+    }
+  }
+}
+
+/* Responsive */
+
+@media screen and (max-width: 250px) {
+  .tele-counter {
+    width: 100%;
+    max-width: 230px;
+    padding: 18px 12px;
+    border-radius: 16px;
+
+    h1 {
+      font-size: 1.1rem;
+    }
+
+    h2 {
+      font-size: 2.2rem;
+      margin: 15px 0 20px;
+    }
+
+    .btn-group {
+      flex-direction: column;
+      gap: 8px;
+
+      button {
+        width: 100%;
+        padding: 10px;
+        font-size: 0.85rem;
+      }
+    }
+  }
+}
